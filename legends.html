@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karnataka Legends - Icons & Heroes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;600;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .legends-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2.5rem;margin-top:3rem}
+        .legend-card{background:var(--dark-bg);border-radius:20px;overflow:hidden;border:2px solid var(--hot-pink);transition:all .4s}
+        .legend-card:hover{transform:translateY(-10px);box-shadow:0 15px 50px rgba(255,0,128,.4)}
+        .legend-image{height:200px;background:linear-gradient(135deg,var(--deep-purple),var(--hot-pink));display:flex;align-items:center;justify-content:center;font-size:5rem}
+        .legend-content{padding:2rem}
+        .legend-content h3{font-size:1.8rem;color:var(--hot-pink);margin-bottom:.5rem;font-weight:800}
+        .legend-years{font-family:'Space Mono',monospace;color:var(--cyber-yellow);margin-bottom:1rem}
+    </style>
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+    <nav>
+        <a href="index.html" class="logo">KARNATAKA.EXE</a>
+        <div class="nav-container">
+            <div class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="timeline.html">Timeline</a></li>
+                <li><a href="regions.html">Regions</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="languages.html">Languages</a></li>
+                <li><a href="legends.html" class="active">Legends</a></li>
+                <li><a href="food.html">Food</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height:60vh">
+        <div class="hero-grid"></div>
+        <div class="hero-content">
+            <h1 class="glitch" data-text="THE LEGENDS">THE LEGENDS</h1>
+            <p class="hero-subtitle">Icons Who Made Karnataka Proud</p>
+            <p class="hero-description">From ancient poets to modern innovators 👑</p>
+        </div>
+    </section>
+
+    <section class="content-container">
+        <div class="legends-grid">
+            <div class="legend-card fade-up">
+                <div class="legend-image">📜</div>
+                <div class="legend-content">
+                    <h3>Adikavi Pampa</h3>
+                    <p class="legend-years">902-975 CE</p>
+                    <p>The FIRST great Kannada poet. Wrote Adipurana and Vikramarjuna Vijaya. Literally started the Kannada literary tradition. Considered one of the three gems of Kannada literature.</p>
+                </div>
+            </div>
+
+            <div class="legend-card fade-up">
+                <div class="legend-image">🕉️</div>
+                <div class="legend-content">
+                    <h3>Basavanna</h3>
+                    <p class="legend-years">1131-1167 CE</p>
+                    <p>Social reformer who started the Vachana movement. Challenged caste system, promoted equality, and wrote poetry that still hits today. "Work is worship" philosophy. Revolutionary.</p>
+                </div>
+            </div>
+
+            <div class="legend-card fade-up">
+                <div class="legend-image">👑</div>
+                <div class="legend-content">
+                    <h3>Krishnadevaraya</h3>
+                    <p class="legend-years">1471-1529 CE</p>
+                    <p>Emperor of Vijayanagara, warrior, poet, and patron of arts. His rule was the golden age. Wrote "Amuktamalyada" in Telugu. Maintained relations with Portugal. The ultimate Renaissance king.</p>
+                </div>
+            </div>
+
+            <div class="legend-card fade-up">
+                <div class="legend-image">🐅</div>
+                <div class="legend-content">
+                    <h3>Tipu Sultan</h3>
+                    <p class="legend-years">1750-1799 CE</p>
+                    <p>The Tiger of Mysore. Innovator, warrior, and ahead of his time. Invented military rockets, promoted trade and education. Fought the British till his last breath. Absolute legend.</p>
+                </div>
+            </div>
+
+            <div class="legend-card fade-up">
+                <div class="legend-image">📖</div>
+                <div class="legend-content">
+                    <h3>Kuvempu</h3>
+                    <p class="legend-years">1904-1994</p>
+                    <p>First Kannada writer to win Jnanpith Award. Wrote "Ramayana Darshanam," Karnataka's unofficial state anthem "Jaya Bharata Jananiya Tanujate." Poet, novelist, philosopher - the whole package.</p>
+                </div>
+            </div>
+
+            <div class="legend-card fade-up">
+                <div class="legend-image">🎬</div>
+                <div class="legend-content">
+                    <h3>Dr. Rajkumar</h3>
+                    <p class="legend-years">1929-2006</p>
+                    <p>The cultural icon. 200+ films, singer, actor, Kannada pride personified. When he passed, millions mourned. He's not just a star - he's Karnataka's emotion. Namma Annavru. ❤️</p>
+                </div>
+            </div>
+
+            <div class="legend-card fade-up">
+                <div class="legend-image">🎤</div>
+                <div class="legend-content">
+                    <h3>Purandara Dasa</h3>
+                    <p class="legend-years">1484-1564</p>
+                    <p>Father of Carnatic Music. Composed 475,000 songs (most lost, but 1000+ survive). Created the teaching framework still used today. Musical genius and devotional legend.</p>
+                </div>
+            </div>
+
+            <div class="legend-card fade-up">
+                <div class="legend-image">💻</div>
+                <div class="legend-content">
+                    <h3>N.R. Narayana Murthy</h3>
+                    <p class="legend-years">1946-Present</p>
+                    <p>Co-founded Infosys, put Bangalore on the global tech map. Built a company culture that became legendary. Transformed Karnataka into India's Silicon Valley. Tech titan.</p>
+                </div>
+            </div>
+
+            <div class="legend-card fade-up">
+                <div class="legend-image">✍️</div>
+                <div class="legend-content">
+                    <h3>Girish Karnad</h3>
+                    <p class="legend-years">1938-2019</p>
+                    <p>Playwright, actor, director, and intellectual. Won Jnanpith Award. Plays like "Tughlaq" and "Hayavadana" are studied worldwide. Multi-talented genius.</p>
+                </div>
+            </div>
+
+            <div class="legend-card fade-up">
+                <div class="legend-image">🎨</div>
+                <div class="legend-content">
+                    <h3>Ranna</h3>
+                    <p class="legend-years">949-? CE</p>
+                    <p>One of the three gems of Kannada literature. Court poet of Western Chalukya. Wrote "Sahasa Bhima Vijayam." Master of Champu style (mix of prose and poetry).</p>
+                </div>
+            </div>
+
+            <div class="legend-card fade-up">
+                <div class="legend-image">🏏</div>
+                <div class="legend-content">
+                    <h3>Rahul Dravid</h3>
+                    <p class="legend-years">1973-Present</p>
+                    <p>The Wall. Test cricket legend. 13,000+ Test runs. Gentleman of cricket. Now coaching India. Bangalore boy who made the nation proud. Class personified. 🏏</p>
+                </div>
+            </div>
+
+            <div class="legend-card fade-up">
+                <div class="legend-image">🚀</div>
+                <div class="legend-content">
+                    <h3>U.R. Rao</h3>
+                    <p class="legend-years">1932-2017</p>
+                    <p>Space scientist, ex-ISRO chairman. Built India's satellite program. Put India in space. Literally reached for the stars from Karnataka.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Explore Our Food Next</h2>
+        <p>From Jolada Rotti to Mysore Pak - a delicious journey</p>
+        <a href="food.html" class="btn btn-primary">Food Game →</a>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h2 class="section-title" style="margin-bottom:1rem">KARNATAKA</h2>
+            <p style="font-size:1.2rem;margin-bottom:2rem">ನಮ್ಮ ಕರ್ನಾಟಕ, ನಮ್ಮ ಹೆಮ್ಮೆ</p>
+            <div class="footer-links">
+                <a href="timeline.html">Timeline</a><a href="regions.html">Regions</a><a href="culture.html">Culture</a>
+                <a href="languages.html">Languages</a><a href="legends.html">Legends</a><a href="food.html">Food</a>
+            </div>
+            <div class="footer-socials"><a href="#">📘</a><a href="#">📷</a><a href="#">🐦</a><a href="#">📺</a><a href="#">💬</a></div>
+            <p class="footer-text">Built with 💜 for Karnataka</p>
+            <p class="footer-text" style="margin-top:2rem;opacity:.5;font-size:.8rem">© 2026</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

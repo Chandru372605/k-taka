@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karnataka Languages - Linguistic Diversity</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;600;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .language-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(350px,1fr));gap:2rem;margin-top:3rem}
+        .lang-card{background:var(--card-dark);padding:2.5rem;border-radius:20px;border:3px solid transparent;transition:all .4s}
+        .lang-card:hover{border-color:var(--accent-green);box-shadow:0 10px 40px rgba(0,255,136,.3)}
+        .lang-card h3{font-family:'Bebas Neue',cursive;font-size:2rem;color:var(--accent-green);margin-bottom:1rem}
+        .lang-script{font-size:3rem;color:var(--electric-blue);margin:1rem 0;display:block}
+    </style>
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+    <nav>
+        <a href="index.html" class="logo">KARNATAKA.EXE</a>
+        <div class="nav-container">
+            <div class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="timeline.html">Timeline</a></li>
+                <li><a href="regions.html">Regions</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="languages.html" class="active">Languages</a></li>
+                <li><a href="legends.html">Legends</a></li>
+                <li><a href="food.html">Food</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height:60vh">
+        <div class="hero-grid"></div>
+        <div class="hero-content">
+            <h1 class="glitch" data-text="LANGUAGE LEGACY">LANGUAGE LEGACY</h1>
+            <p class="hero-subtitle">Karnataka's Linguistic Diversity</p>
+            <p class="hero-description">From 2000-year-old Tulu to classical Kannada 🗣️</p>
+        </div>
+    </section>
+
+    <section class="content-container">
+        <div class="language-cards">
+            <div class="lang-card fade-up">
+                <h3>KANNADA (ಕನ್ನಡ)</h3>
+                <span class="lang-script">ನಮಸ್ಕಾರ</span>
+                <p><strong>The OG:</strong> Official language, 2000+ years old. One of the oldest Dravidian languages. Has its own script, derived from Brahmi. Classical language status (2008). 8 Jnanpith awards - most by any Indian language!</p>
+                <p><strong>Speakers:</strong> 44+ million people</p>
+                <p><strong>Literature:</strong> From Adikavi Pampa (10th century) to modern writers, the literary tradition is DEEP. Kavirajamarga (850 CE) is one of the oldest works on rhetoric.</p>
+                <p><strong>Dialects:</strong> Every region has its flavor - Bangalore Kannada, Mysore Kannada, North Karnataka Kannada, Coastal Kannada. All beautiful.</p>
+            </div>
+
+            <div class="lang-card fade-up">
+                <h3>TULU (ತುಳು)</h3>
+                <span class="lang-script">ಎನ್ಚಾ ಉಳ್ಳೆರ್?</span>
+                <p><strong>Ancient AF:</strong> 2000+ years old, spoken in coastal Karnataka. No official script currently (historically had Tigalari script). Oral tradition is STRONG.</p>
+                <p><strong>Speakers:</strong> 2+ million people</p>
+                <p><strong>Culture:</strong> Unique folk traditions, Yakshagana (Tulu version), Bhuta Kola, and a thriving film industry (Tulu cinema is growing!).</p>
+                <p><strong>Fun fact:</strong> Tulu was once the court language of several coastal kingdoms. It's survived purely through community pride and oral tradition. Respect! 👏</p>
+            </div>
+
+            <div class="lang-card fade-up">
+                <h3>KONKANI (कोंकणी)</h3>
+                <span class="lang-script">कसो आसा?</span>
+                <p><strong>Coastal Connect:</strong> Spoken by Konkani communities in Uttara Kannada and Udupi. Official language of Goa, but Karnataka has significant speakers too.</p>
+                <p><strong>Speakers:</strong> Several lakhs in Karnataka</p>
+                <p><strong>Script:</strong> Written in Devanagari, Kannada, and Roman scripts</p>
+                <p><strong>Culture:</strong> Rich musical tradition, unique cuisine, and festivals. The community has maintained identity across regions.</p>
+            </div>
+
+            <div class="lang-card fade-up">
+                <h3>KODAVA (ಕೊಡವ ತಕ್ಕ್)</h3>
+                <span class="lang-script">Nangi yencha?</span>
+                <p><strong>Hills Language:</strong> Native to Kodagu (Coorg). Distinct from Kannada. No script of its own, uses Kannada script.</p>
+                <p><strong>Speakers:</strong> ~1.5 lakh people</p>
+                <p><strong>Culture:</strong> The Kodava people have unique traditions - martial arts, festivals (Puthari), and a warrior heritage. The language reflects mountain life and coffee culture.</p>
+                <p><strong>Status:</strong> Endangered but communities are fighting to preserve it through schools and cultural programs.</p>
+            </div>
+
+            <div class="lang-card fade-up">
+                <h3>URDU (اُردُو)</h3>
+                <span class="lang-script">کیسے ہو؟</span>
+                <p><strong>North Karnataka Strong:</strong> Second official language in Karnataka. Significant in Bijapur, Gulbarga, and Bangalore.</p>
+                <p><strong>Speakers:</strong> 10+ million in Karnataka</p>
+                <p><strong>Heritage:</strong> Legacy of the Deccan Sultanates. Rich literary tradition, poetry (Shayari), and Deccani culture.</p>
+                <p><strong>Cultural Impact:</strong> Cuisine, music, architecture - Urdu has shaped Karnataka's culture significantly.</p>
+            </div>
+
+            <div class="lang-card fade-up">
+                <h3>BEARY (ಬ್ಯಾರಿ ಬಾಸೆ)</h3>
+                <span class="lang-script">Encha ulleiga?</span>
+                <p><strong>Coastal Gem:</strong> Indo-Aryan language spoken by Beary Muslims in coastal Karnataka. Mix of Malayalam, Tulu, and Arabic influences.</p>
+                <p><strong>Speakers:</strong> ~2 lakh people</p>
+                <p><strong>Unique:</strong> Oral tradition, no standard script. Uses Arabic script or Kannada when written.</p>
+                <p><strong>Culture:</strong> Distinct cuisine (Beary biryani is LEGENDARY), folk songs, and traditions.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Meet the Legends Next</h2>
+        <p>From Basavanna to Dr. Rajkumar - icons who shaped Karnataka</p>
+        <a href="legends.html" class="btn btn-primary">The Legends →</a>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h2 class="section-title" style="margin-bottom:1rem">KARNATAKA</h2>
+            <p style="font-size:1.2rem;margin-bottom:2rem">ನಮ್ಮ ಕರ್ನಾಟಕ, ನಮ್ಮ ಹೆಮ್ಮೆ</p>
+            <div class="footer-links">
+                <a href="timeline.html">Timeline</a><a href="regions.html">Regions</a><a href="culture.html">Culture</a>
+                <a href="languages.html">Languages</a><a href="legends.html">Legends</a><a href="food.html">Food</a>
+            </div>
+            <div class="footer-socials"><a href="#">📘</a><a href="#">📷</a><a href="#">🐦</a><a href="#">📺</a><a href="#">💬</a></div>
+            <p class="footer-text">Built with 💜 for Karnataka</p>
+            <p class="footer-text" style="margin-top:2rem;opacity:.5;font-size:.8rem">© 2026</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

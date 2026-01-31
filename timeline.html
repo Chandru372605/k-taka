@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karnataka Timeline - 2000+ Years of History</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;600;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Timeline specific styles */
+        .timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--neon-orange), var(--hot-pink), var(--electric-blue));
+        }
+
+        .timeline-item {
+            display: flex;
+            margin-bottom: 4rem;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(odd) {
+            flex-direction: row-reverse;
+        }
+
+        .timeline-content {
+            width: 45%;
+            background: var(--card-dark);
+            padding: 2rem;
+            border-radius: 15px;
+            border: 2px solid transparent;
+            transition: all 0.4s;
+            position: relative;
+        }
+
+        .timeline-content:hover {
+            border-color: var(--neon-orange);
+            transform: scale(1.02);
+            box-shadow: 0 10px 40px rgba(255, 107, 53, 0.3);
+        }
+
+        .timeline-year {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 3rem;
+            color: var(--cyber-yellow);
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-title {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--neon-orange);
+            margin-bottom: 1rem;
+        }
+
+        .timeline-text {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            opacity: 0.9;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            transform: translate(-50%, 20px);
+            width: 20px;
+            height: 20px;
+            background: var(--cyber-yellow);
+            border-radius: 50%;
+            border: 4px solid var(--dark-bg);
+            box-shadow: 0 0 20px var(--cyber-yellow);
+        }
+
+        @media (max-width: 768px) {
+            .timeline::before {
+                left: 0;
+            }
+
+            .timeline-item {
+                flex-direction: column !important;
+            }
+
+            .timeline-content {
+                width: 100%;
+                margin-left: 2rem;
+            }
+
+            .timeline-dot {
+                left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html" class="logo">KARNATAKA.EXE</a>
+        <div class="nav-container">
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="timeline.html" class="active">Timeline</a></li>
+                <li><a href="regions.html">Regions</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="languages.html">Languages</a></li>
+                <li><a href="legends.html">Legends</a></li>
+                <li><a href="food.html">Food</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" style="min-height: 60vh;">
+        <div class="hero-grid"></div>
+        <div class="hero-content">
+            <h1 class="glitch" data-text="THE TIMELINE">THE TIMELINE</h1>
+            <p class="hero-subtitle">2000+ Years of Karnataka History</p>
+            <p class="hero-description">From Mauryas to Metaverse - every empire, every revolution, every moment that shaped us. 🚀</p>
+        </div>
+    </section>
+
+    <!-- Timeline Content -->
+    <section class="content-container">
+        <div class="timeline">
+            <div class="timeline-item fade-up">
+                <div class="timeline-content">
+                    <div class="timeline-year">3rd Century BCE</div>
+                    <h3 class="timeline-title">Mauryan Empire Era</h3>
+                    <p class="timeline-text">Emperor Ashoka's influence reaches Karnataka. The famous Brahmi inscriptions at Maski confirm his presence. Jainism and Buddhism start spreading like wildfire across the region. Shravanabelagola becomes a major Jain center.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item fade-up">
+                <div class="timeline-content">
+                    <div class="timeline-year">3rd-6th Century CE</div>
+                    <h3 class="timeline-title">Kadamba Dynasty</h3>
+                    <p class="timeline-text">First major dynasty with Kannada as the official court language. Mayurasharma founds Banavasi as the capital. These guys literally started the whole "Kannada Pride" movement. They minted coins with Kannada script - talk about representation!</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item fade-up">
+                <div class="timeline-content">
+                    <div class="timeline-year">543-753 CE</div>
+                    <h3 class="timeline-title">Badami Chalukyas</h3>
+                    <p class="timeline-text">The OG Chalukyas who made Badami their capital. Pulakeshin II defeated Harsha - literally the biggest flex in South Indian history. They built those insane rock-cut cave temples at Badami, Aihole, and Pattadakal. Architecture game was STRONG. 💪</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item fade-up">
+                <div class="timeline-content">
+                    <div class="timeline-year">753-973 CE</div>
+                    <h3 class="timeline-title">Rashtrakuta Dynasty</h3>
+                    <p class="timeline-text">Based out of Manyakheta (modern-day Malkhed). These legends carved the ENTIRE Kailasa Temple at Ellora from a SINGLE rock. Kings like Amoghavarsha I were poets and warriors. Kannada literature was hitting different during this era.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item fade-up">
+                <div class="timeline-content">
+                    <div class="timeline-year">973-1200 CE</div>
+                    <h3 class="timeline-title">Later Chalukyas</h3>
+                    <p class="timeline-text">Chalukyas made a comeback with Kalyani as capital. This period saw the rise of the Vachana movement - basically medieval social media but in poetry form. Basavanna and other Vachanakaras were dropping truth bombs about equality and social justice.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item fade-up">
+                <div class="timeline-content">
+                    <div class="timeline-year">1040-1346 CE</div>
+                    <h3 class="timeline-title">Hoysala Empire</h3>
+                    <p class="timeline-text">The architecture gods. Their temples at Belur, Halebidu, and Somanathapura are literally masterpieces - so intricate that you'd think they used lasers. Every inch is carved with stories. These weren't just temples, they were 3D encyclopedias in stone. UNESCO approved! ✅</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item fade-up">
+                <div class="timeline-content">
+                    <div class="timeline-year">1336-1646 CE</div>
+                    <h3 class="timeline-title">Vijayanagara Empire</h3>
+                    <p class="timeline-text">The GOAT of South Indian empires. Hampi was basically the NYC of medieval India - rich, powerful, cosmopolitan. Krishnadevaraya was the ultimate Renaissance king - warrior, poet, patron of arts. The empire fell in 1565 at Talikota, but the legacy? Immortal. Hampi's ruins still give us chills. 🏛️</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item fade-up">
+                <div class="timeline-content">
+                    <div class="timeline-year">1399-1686 CE</div>
+                    <h3 class="timeline-title">Bahmani & Bijapur Sultanates</h3>
+                    <p class="timeline-text">North Karnataka's Islamic golden age. The Adil Shahis of Bijapur built Gol Gumbaz - the second-largest dome in the world WITHOUT pillars. The whispering gallery is acoustic engineering at its finest. Ibrahim Rauza is called the "Taj Mahal of the Deccan" for a reason.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item fade-up">
+                <div class="timeline-content">
+                    <div class="timeline-year">1399-1947 CE</div>
+                    <h3 class="timeline-title">Mysore Kingdom (Wodeyars)</h3>
+                    <p class="timeline-text">The dynasty that gave us modern Mysuru. Hyder Ali and Tipu Sultan made the kingdom a military powerhouse. Tipu literally invented rockets (the weapon kind) before it was cool. After British rule, the Wodeyars came back and built modern Mysore Palace - that thing is LIT (literally, they light it up every Sunday). ✨</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item fade-up">
+                <div class="timeline-content">
+                    <div class="timeline-year">1761-1799 CE</div>
+                    <h3 class="timeline-title">Haider Ali & Tipu Sultan Era</h3>
+                    <p class="timeline-text">The Tiger of Mysore wasn't playing around. Tipu Sultan fought FOUR wars against the British. He modernized the army, promoted trade, and was basically decades ahead of his time. Introduced sericulture (silk production), advanced rocketry, and maintained diplomatic relations worldwide. Respect. 🐅</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item fade-up">
+                <div class="timeline-content">
+                    <div class="timeline-year">1947-1956 CE</div>
+                    <h3 class="timeline-title">Post-Independence</h3>
+                    <p class="timeline-text">Karnataka was fragmented into Mysore State, Hyderabad-Karnataka, Bombay-Karnataka, and Madras-Karnataka. People fought hard for unification. The Gokak agitation and countless protests showed our love for our language and identity.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item fade-up">
+                <div class="timeline-content">
+                    <div class="timeline-year">1956</div>
+                    <h3 class="timeline-title">Formation of Karnataka</h3>
+                    <p class="timeline-text">November 1st - Karnataka Rajyotsava! All Kannada-speaking regions unified into one state. Initially called Mysore State, renamed to Karnataka in 1973. This was peak unity. Everyone, from North to South, came together. ನಮ್ಮ ಕರ್ನಾಟಕ! 🎉</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item fade-up">
+                <div class="timeline-content">
+                    <div class="timeline-year">1980s-Present</div>
+                    <h3 class="timeline-title">Tech Revolution</h3>
+                    <p class="timeline-text">Bangalore becomes Bengaluru, the Silicon Valley of India. IT boom transforms the state. From Infosys to startups, Karnataka leads India's tech revolution. We went from ancient temples to tech temples. The glow-up is REAL. Now we're literally coding the future. 💻🚀</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation to Next Page -->
+    <section class="cta-section">
+        <h2>Explore Our Regions Next</h2>
+        <p>Discover the unique cultures of North Karnataka, South Karnataka, Tulu Nadu, and Malnad</p>
+        <a href="regions.html" class="btn btn-primary">Explore Regions →</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <h2 class="section-title" style="margin-bottom: 1rem;">KARNATAKA</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem;">ನಮ್ಮ ಕರ್ನಾಟಕ, ನಮ್ಮ ಹೆಮ್ಮೆ // Our Karnataka, Our Pride</p>
+            
+            <div class="footer-links">
+                <a href="timeline.html">Timeline</a>
+                <a href="regions.html">Regions</a>
+                <a href="culture.html">Culture</a>
+                <a href="languages.html">Languages</a>
+                <a href="legends.html">Legends</a>
+                <a href="food.html">Food</a>
+            </div>
+
+            <div class="footer-socials">
+                <a href="#">📘</a>
+                <a href="#">📷</a>
+                <a href="#">🐦</a>
+                <a href="#">📺</a>
+                <a href="#">💬</a>
+            </div>
+
+            <p class="footer-text">Built with 💜 for Karnataka</p>
+            <p class="footer-text" style="margin-top: 2rem; opacity: 0.5; font-size: 0.8rem;">© 2026 // Made for Gen-Z Karnataka enthusiasts</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karnataka Regions - Diverse Cultures</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;600;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .regional-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .region-card {
+            background: var(--card-dark);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 2px solid transparent;
+            transition: all 0.4s;
+        }
+
+        .region-card:hover {
+            border-color: var(--electric-blue);
+            transform: translateY(-10px);
+            box-shadow: 0 15px 50px rgba(0, 217, 255, 0.4);
+        }
+
+        .region-header {
+            padding: 2rem;
+            background: linear-gradient(135deg, rgba(255, 107, 53, 0.2), rgba(0, 217, 255, 0.2));
+            border-bottom: 2px solid var(--neon-orange);
+        }
+
+        .region-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .region-name {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 2.5rem;
+            color: var(--neon-orange);
+            margin-bottom: 0.5rem;
+        }
+
+        .region-kannada {
+            font-size: 1.5rem;
+            color: var(--electric-blue);
+            margin-bottom: 0.5rem;
+        }
+
+        .region-content {
+            padding: 2rem;
+        }
+
+        .region-section {
+            margin-bottom: 1.5rem;
+        }
+
+        .region-section h4 {
+            font-family: 'Space Mono', monospace;
+            font-size: 1rem;
+            color: var(--cyber-yellow);
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+        }
+
+        .region-section p {
+            font-size: 1rem;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        .region-section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .region-section li {
+            padding-left: 1.5rem;
+            position: relative;
+            margin-bottom: 0.5rem;
+        }
+
+        .region-section li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: var(--hot-pink);
+        }
+    </style>
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+
+    <nav>
+        <a href="index.html" class="logo">KARNATAKA.EXE</a>
+        <div class="nav-container">
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="timeline.html">Timeline</a></li>
+                <li><a href="regions.html" class="active">Regions</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="languages.html">Languages</a></li>
+                <li><a href="legends.html">Legends</a></li>
+                <li><a href="food.html">Food</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 60vh;">
+        <div class="hero-grid"></div>
+        <div class="hero-content">
+            <h1 class="glitch" data-text="REGIONAL VIBES">REGIONAL VIBES</h1>
+            <p class="hero-subtitle">Karnataka's Diverse Cultures</p>
+            <p class="hero-description">From coastal beaches to mountain peaks - each region has its own flavor 🌍</p>
+        </div>
+    </section>
+
+    <section class="content-container">
+        <div class="regional-grid">
+            <div class="region-card fade-up">
+                <div class="region-header">
+                    <span class="region-icon">🏜️</span>
+                    <h3 class="region-name">NORTH KARNATAKA</h3>
+                    <p class="region-kannada">ಉತ್ತರ ಕರ್ನಾಟಕ</p>
+                </div>
+                <div class="region-content">
+                    <div class="region-section">
+                        <h4>// The Vibe</h4>
+                        <p>Raw, rustic, and REAL. This is where history breathes. The accent hits different, the food hits harder, and the hospitality is unmatched. Think vast plains, hot summers, and people with hearts of gold.</p>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Main Districts</h4>
+                        <ul>
+                            <li>Belgaum (Belagavi) - Border city energy</li>
+                            <li>Bijapur (Vijayapura) - Architectural heaven</li>
+                            <li>Hubli-Dharwad - Twin city vibes</li>
+                            <li>Bagalkot - History on every corner</li>
+                            <li>Gulbarga (Kalaburagi) - Cultural capital</li>
+                            <li>Raichur - Historic fort city</li>
+                            <li>Ballari (Bellary) - Mining hub</li>
+                        </ul>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Legendary Spots</h4>
+                        <ul>
+                            <li>Gol Gumbaz - Acoustic marvel, world's 2nd largest dome</li>
+                            <li>Badami Caves - Rock-cut genius from 6th century</li>
+                            <li>Aihole - Cradle of Indian architecture</li>
+                            <li>Pattadakal - UNESCO World Heritage Site</li>
+                            <li>Hampi - Need we say more? UNESCO heaven</li>
+                            <li>Ibrahim Rauza - Taj of the Deccan</li>
+                        </ul>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Food Culture</h4>
+                        <ul>
+                            <li>Jolada Rotti - Sorghum flatbread (the OG carb)</li>
+                            <li>Ennegai - Stuffed brinjal curry 🔥</li>
+                            <li>Girmit - Spicy puffed rice snack</li>
+                            <li>Karadantu - Sesame sweet bars</li>
+                            <li>Dharwad Peda - The GOAT of sweets</li>
+                            <li>Shenga Chutney - Peanut chutney perfection</li>
+                        </ul>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Cultural Flex</h4>
+                        <p>Home to Vachana literature, traditional wrestling (kushti), folk theater, and some of the most ancient monuments in India. The Kannada here is pure, poetic, and powerful. They keep traditions ALIVE. Festivals like Ugadi and Ganesh Chaturthi are massive here.</p>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Language Note</h4>
+                        <p>North Karnataka Kannada has its own distinct accent and vocabulary. Urdu is widely spoken too. The region is bilingual and proud of both linguistic traditions.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="region-card fade-up">
+                <div class="region-header">
+                    <span class="region-icon">🏞️</span>
+                    <h3 class="region-name">SOUTH KARNATAKA</h3>
+                    <p class="region-kannada">ದಕ್ಷಿಣ ಕರ್ನಾಟಕ</p>
+                </div>
+                <div class="region-content">
+                    <div class="region-section">
+                        <h4>// The Vibe</h4>
+                        <p>From tech hubs to coffee plantations, this region is diverse AF. You've got Bangalore's cosmopolitan energy, Mysore's royal heritage, and Coorg's misty hills. It's giving main character energy.</p>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Main Districts</h4>
+                        <ul>
+                            <li>Bengaluru - Silicon City, tech capital 💻</li>
+                            <li>Mysuru - Cultural & heritage capital 👑</li>
+                            <li>Mandya - Sugar bowl of Karnataka</li>
+                            <li>Kodagu (Coorg) - Scotland of India</li>
+                            <li>Hassan - Hoysala temple central</li>
+                            <li>Tumakuru - Coconut city</li>
+                            <li>Ramanagara - Silk city (Sholay location!)</li>
+                            <li>Chamarajanagar - Wildlife paradise</li>
+                        </ul>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Legendary Spots</h4>
+                        <ul>
+                            <li>Mysore Palace - Royal flex, lit up every Sunday</li>
+                            <li>Belur & Halebidu - Architecture porn (Hoysala)</li>
+                            <li>Shravanabelagola - 57ft Bahubali statue</li>
+                            <li>Chamundi Hills - Spiritual vibes</li>
+                            <li>Nandi Hills - Sunrise spot, weekend escape</li>
+                            <li>Bannerghatta - Wildlife sanctuary near Bangalore</li>
+                            <li>Tipu Sultan's Summer Palace - History in the city</li>
+                        </ul>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Food Culture</h4>
+                        <ul>
+                            <li>Bisi Bele Bath - The ultimate comfort food</li>
+                            <li>Mysore Pak - Sweet gold, palace specialty</li>
+                            <li>Masala Dosa - Crispy perfection</li>
+                            <li>Ragi Mudde - Healthy carb load</li>
+                            <li>Coorg Pandi Curry - Pork heaven 🐷</li>
+                            <li>Filter Coffee - The only coffee ☕</li>
+                            <li>Chitranna - Lemon rice specialty</li>
+                        </ul>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Cultural Flex</h4>
+                        <p>Dasara celebrations in Mysore (10-day festival with elephant processions), classical music/dance traditions, literary heritage, and now - startup culture! This is where ancient meets modern. You can attend a Bharatanatyam performance and a tech conference on the same day.</p>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Modern Identity</h4>
+                        <p>Bangalore is the startup capital of India with 200,000+ startups. It's home to India's space program (ISRO), defense research (DRDO), and most IT giants. The city speaks every language on earth but Kannada pride is strong.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="region-card fade-up">
+                <div class="region-header">
+                    <span class="region-icon">🌊</span>
+                    <h3 class="region-name">TULU NADU</h3>
+                    <p class="region-kannada">ತುಳುನಾಡು // Coastal Karnataka</p>
+                </div>
+                <div class="region-content">
+                    <div class="region-section">
+                        <h4>// The Vibe</h4>
+                        <p>Beaches, temples, and BUNS! This coastal strip has its own identity, language (Tulu), and culture. It's spicy, both in food and personality. The people are chill but fierce - perfect beach energy. 🏖️</p>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Main Districts</h4>
+                        <ul>
+                            <li>Dakshina Kannada (Mangaluru) - Coastal capital</li>
+                            <li>Udupi - Temple town & food mecca</li>
+                            <li>Uttara Kannada (Karwar) - North coastal gem</li>
+                        </ul>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Language Flex</h4>
+                        <p>Tulu is one of the oldest Dravidian languages (2000+ years old!). It's not official but everyone speaks it with pride. Konkani and Beary are also spoken. Multilingual kings and queens here. The Tulu film industry (Coastalwood) is BOOMING! 🎬</p>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Legendary Spots</h4>
+                        <ul>
+                            <li>Udupi Sri Krishna Temple - Prasada is divine</li>
+                            <li>Murudeshwara - 123ft Shiva statue by the sea</li>
+                            <li>St. Mary's Islands - Geological wonder</li>
+                            <li>Gokarna - Spiritual beaches, backpacker heaven</li>
+                            <li>Karla & Kadri Temples - Ancient energy</li>
+                            <li>Malpe Beach - Clean coastal vibes</li>
+                            <li>Netrani Island - Scuba diving paradise</li>
+                        </ul>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Food Culture</h4>
+                        <ul>
+                            <li>Mangalore Buns - Fluffy banana bread</li>
+                            <li>Neer Dosa - Paper-thin rice crepes</li>
+                            <li>Kane Rava Fry - Lady fish perfection</li>
+                            <li>Ghee Roast - Mangalore's spicy gift to the world</li>
+                            <li>Goli Baje - Crispy fritters, tea-time MVP</li>
+                            <li>Patrode - Steamed colocasia rolls</li>
+                            <li>Chicken Sukka - Dry masala heaven 🐔</li>
+                            <li>Kori Rotti - Chicken curry with crispy wafers</li>
+                        </ul>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Cultural Flex</h4>
+                        <p>Yakshagana performances (traditional dance-drama all night long), Bhuta Kola (spirit worship ritual), and Kambala (buffalo races in paddy fields - July to March). The culture here is WILD and rooted in ancient traditions. Education is big - literacy rates are insane. Banking genius (Syndicate Bank, Canara Bank, Corporation Bank all started here).</p>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Festival Season</h4>
+                        <ul>
+                            <li>Dasara - But coastal style with unique traditions</li>
+                            <li>Kambala - Buffalo racing season (traditional sport)</li>
+                            <li>Karavali Utsav - Coastal cultural festival</li>
+                            <li>Mosaru Kudike - Traditional games with curd pots</li>
+                            <li>Aati month - Special coastal monsoon rituals</li>
+                        </ul>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Business DNA</h4>
+                        <p>This region has an entrepreneurial spirit. From banking to hospitality to Gulf remittances, coastal Karnataka has always been business-savvy. The diaspora is massive - Tulu/Mangalorean communities worldwide stay connected to roots.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="region-card fade-up">
+                <div class="region-header">
+                    <span class="region-icon">☔</span>
+                    <h3 class="region-name">MALNAD</h3>
+                    <p class="region-kannada">ಮಲೆನಾಡು // Hill Country</p>
+                </div>
+                <div class="region-content">
+                    <div class="region-section">
+                        <h4>// The Vibe</h4>
+                        <p>Misty mountains, endless rain, and coffee estates. This is Karnataka's green lung. The Western Ghats run through here, making it a biodiversity hotspot. It's giving cottagecore fantasy meets monsoon romance. 🌧️</p>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Main Areas</h4>
+                        <ul>
+                            <li>Chikmagalur - Coffee land, birthplace of Indian coffee ☕</li>
+                            <li>Kodagu (Coorg) - Hill station heaven</li>
+                            <li>Shimoga (Shivamogga) - Nature's paradise</li>
+                            <li>Hassan - Temple district</li>
+                            <li>Parts of Uttara Kannada - Coastal mountains</li>
+                        </ul>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Natural Wonders</h4>
+                        <ul>
+                            <li>Jog Falls - India's 2nd highest waterfall (253m drop)</li>
+                            <li>Kudremukh - Trekker's dream, horse-face mountain</li>
+                            <li>Mullayanagiri - Karnataka's highest peak (1930m)</li>
+                            <li>Agumbe - India's Cherrapunji, rainforest research</li>
+                            <li>Bhadra Wildlife Sanctuary - Tiger territory</li>
+                            <li>Sharavathi Valley - Untouched wilderness</li>
+                            <li>Kundadri Hills - Jain heritage meets nature</li>
+                        </ul>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Coffee & Spices</h4>
+                        <p>This is where India's best coffee comes from. Coffee estates everywhere - Arabica and Robusta varieties. Also grows cardamom, pepper, arecanut. The plantations are family-owned heritage properties, some dating back 150+ years. Coffee tourism is HUGE.</p>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Food Culture</h4>
+                        <ul>
+                            <li>Akki Rotti - Rice flatbread with local greens</li>
+                            <li>Bamboo Shoot Curry - Wild harvest specialty</li>
+                            <li>Wild Mushrooms - Monsoon delicacy</li>
+                            <li>Pandi Curry - Kodava pork with unique spices</li>
+                            <li>Kadambuttu - Steamed rice balls</li>
+                            <li>Noolputtu - Rice string hoppers</li>
+                            <li>Everything served with a VIEW</li>
+                        </ul>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Cultural Flex</h4>
+                        <p>Unique dialect with vocabulary borrowed from nature. Traditional martial arts influences (Coorg). Folk traditions tied to agriculture and monsoon cycles. Coorg people (Kodavas) have their own language, dress (kupya), and warrior heritage. They're coffee planters, army officers, and hospitality legends.</p>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Wildlife & Biodiversity</h4>
+                        <p>Western Ghats biodiversity hotspot. Home to endangered species - lion-tailed macaque, Nilgiri tahr, king cobra (Agumbe is king cobra capital). The forests are ancient and sacred. Conservation efforts are strong.</p>
+                    </div>
+
+                    <div class="region-section">
+                        <h4>// Best Time to Visit</h4>
+                        <p>Monsoon (June-September) for waterfalls and greenery - but roads can be tricky. Winter (October-February) for pleasant weather. Coffee harvest season (November-January) for plantation tours. Each season has its own magic.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Dive Into Our Culture Next</h2>
+        <p>Explore Yakshagana, Carnatic music, traditional arts, and festivals</p>
+        <a href="culture.html" class="btn btn-primary">Explore Culture →</a>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h2 class="section-title" style="margin-bottom: 1rem;">KARNATAKA</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem;">ನಮ್ಮ ಕರ್ನಾಟಕ, ನಮ್ಮ ಹೆಮ್ಮೆ</p>
+            
+            <div class="footer-links">
+                <a href="timeline.html">Timeline</a>
+                <a href="regions.html">Regions</a>
+                <a href="culture.html">Culture</a>
+                <a href="languages.html">Languages</a>
+                <a href="legends.html">Legends</a>
+                <a href="food.html">Food</a>
+            </div>
+
+            <div class="footer-socials">
+                <a href="#">📘</a>
+                <a href="#">📷</a>
+                <a href="#">🐦</a>
+                <a href="#">📺</a>
+                <a href="#">💬</a>
+            </div>
+
+            <p class="footer-text">Built with 💜 for Karnataka</p>
+            <p class="footer-text" style="margin-top: 2rem; opacity: 0.5; font-size: 0.8rem;">© 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

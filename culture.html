@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karnataka Culture - Arts & Traditions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;600;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .culture-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .culture-card {
+            background: var(--card-dark);
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 4px solid var(--hot-pink);
+            transition: all 0.3s;
+        }
+        .culture-card:hover {
+            border-left-width: 8px;
+            transform: translateX(5px);
+            background: rgba(26, 31, 58, 0.8);
+        }
+        .culture-emoji {
+            font-size: 3rem;
+            display: block;
+            margin-bottom: 1rem;
+        }
+        .culture-card h3 {
+            font-size: 1.8rem;
+            color: var(--neon-orange);
+            margin-bottom: 1rem;
+            font-weight: 800;
+        }
+        .culture-card p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+    <nav>
+        <a href="index.html" class="logo">KARNATAKA.EXE</a>
+        <div class="nav-container">
+            <div class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="timeline.html">Timeline</a></li>
+                <li><a href="regions.html">Regions</a></li>
+                <li><a href="culture.html" class="active">Culture</a></li>
+                <li><a href="languages.html">Languages</a></li>
+                <li><a href="legends.html">Legends</a></li>
+                <li><a href="food.html">Food</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 60vh;">
+        <div class="hero-grid"></div>
+        <div class="hero-content">
+            <h1 class="glitch" data-text="CULTURE FILES">CULTURE FILES</h1>
+            <p class="hero-subtitle">Arts, Traditions & Vibes</p>
+            <p class="hero-description">The traditions that make Karnataka iconic 🎭</p>
+        </div>
+    </section>
+
+    <section class="content-container">
+        <div class="culture-grid">
+            <div class="culture-card fade-up">
+                <span class="culture-emoji">🎭</span>
+                <h3>Yakshagana</h3>
+                <p>Traditional theatre that's basically opera meets dance meets storytelling. Performers wear elaborate costumes and makeup. Shows go ALL NIGHT - from sunset to sunrise. The chenda (drum) beats are hypnotic. Coastal Karnataka's pride. It's been around for centuries and is still ALIVE.</p>
+            </div>
+
+            <div class="culture-card fade-up">
+                <span class="culture-emoji">🎵</span>
+                <h3>Carnatic Music</h3>
+                <p>South India's classical music tradition. Karnataka has produced LEGENDS - Purandara Dasa (father of Carnatic music), Thyagaraja, and countless others. December music season in Bangalore/Mysore is when the city becomes a concert hall. Pure devotion in sound waves. 🎶</p>
+            </div>
+
+            <div class="culture-card fade-up">
+                <span class="culture-emoji">💃</span>
+                <h3>Classical Dance</h3>
+                <p>Bharatanatyam, Kuchipudi, and local forms like Dollu Kunitha (drum dance). Every movement tells a story. The mudras (hand gestures) are a whole language. Watching a performance is like reading poetry with your eyes.</p>
+            </div>
+
+            <div class="culture-card fade-up">
+                <span class="culture-emoji">🎨</span>
+                <h3>Mysore Painting</h3>
+                <p>Traditional art with delicate brushwork and gold foil. The colors are natural, the details are insane. Usually depicts gods/goddesses. Each painting takes weeks. It's meditation and art combined. The OG aesthetic.</p>
+            </div>
+
+            <div class="culture-card fade-up">
+                <span class="culture-emoji">🪡</span>
+                <h3>Silk & Textiles</h3>
+                <p>Mysore Silk Sarees, Ilkal Sarees, Molakalmuru Sarees - each region has its signature weave. The craftsmanship is unreal. Hand-woven, naturally dyed, passed down through generations. Wearing one is wearing history.</p>
+            </div>
+
+            <div class="culture-card fade-up">
+                <span class="culture-emoji">🛕</span>
+                <h3>Temple Architecture</h3>
+                <p>From Chalukyan to Hoysala to Dravidian styles. Temples aren't just religious places - they're museums, community centers, and architectural marvels. The sculptures tell stories. Every pillar is carved with details that took YEARS.</p>
+            </div>
+
+            <div class="culture-card fade-up">
+                <span class="culture-emoji">📚</span>
+                <h3>Vachana Literature</h3>
+                <p>12th-century social revolution in poetry form. Basavanna and other Sharanas wrote Vachanas - free verse that challenged caste, rituals, and inequality. Think medieval Twitter but philosophical. These poems are still relevant today. "Work is worship" vibes.</p>
+            </div>
+
+            <div class="culture-card fade-up">
+                <span class="culture-emoji">🎪</span>
+                <h3>Festivals</h3>
+                <p>Dasara (Mysore's 10-day royal celebration), Ugadi (Kannada New Year), Karaga (Bangalore's ancient festival), Kambala (coastal buffalo races), and countless village fairs. Every month has something. The energy is UNMATCHED. 🎉</p>
+            </div>
+
+            <div class="culture-card fade-up">
+                <span class="culture-emoji">🎬</span>
+                <h3>Sandalwood Cinema</h3>
+                <p>Kannada film industry has been dropping classics since the 1930s. From Dr. Rajkumar to Puneeth Rajkumar, Vishnuvardhan to Yash (KGF broke the internet). We make content cinema AND mass entertainers. Best of both worlds.</p>
+            </div>
+
+            <div class="culture-card fade-up">
+                <span class="culture-emoji">🤼</span>
+                <h3>Traditional Sports</h3>
+                <p>Kushti (wrestling), Kambala (buffalo racing), Kabaddi, and Gilli Danda. North Karnataka is famous for producing wrestlers. It's not just sports - it's tradition, discipline, and community bonding.</p>
+            </div>
+
+            <div class="culture-card fade-up">
+                <span class="culture-emoji">🌾</span>
+                <h3>Agriculture Heritage</h3>
+                <p>From paddy fields to coffee estates, agriculture is in our DNA. Organic farming, traditional seed preservation, and sustainable practices have been here for centuries. We were eco-friendly before it was a trend.</p>
+            </div>
+
+            <div class="culture-card fade-up">
+                <span class="culture-emoji">🏺</span>
+                <h3>Handicrafts</h3>
+                <p>Sandalwood carving (Mysore), bidri work (Bidar - silver inlay on metal), Channapatna toys (wooden toys), bronze casting, and more. Every craft has a 500+ year history. These artisans are keeping traditions alive.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Explore Our Languages Next</h2>
+        <p>Discover Kannada, Tulu, Konkani, and more</p>
+        <a href="languages.html" class="btn btn-primary">Languages →</a>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h2 class="section-title" style="margin-bottom: 1rem;">KARNATAKA</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem;">ನಮ್ಮ ಕರ್ನಾಟಕ, ನಮ್ಮ ಹೆಮ್ಮೆ</p>
+            <div class="footer-links">
+                <a href="timeline.html">Timeline</a><a href="regions.html">Regions</a><a href="culture.html">Culture</a>
+                <a href="languages.html">Languages</a><a href="legends.html">Legends</a><a href="food.html">Food</a>
+            </div>
+            <div class="footer-socials"><a href="#">📘</a><a href="#">📷</a><a href="#">🐦</a><a href="#">📺</a><a href="#">💬</a></div>
+            <p class="footer-text">Built with 💜 for Karnataka</p>
+            <p class="footer-text" style="margin-top: 2rem; opacity: 0.5; font-size: 0.8rem;">© 2026</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

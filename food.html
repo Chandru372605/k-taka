@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karnataka Food - Culinary Heritage</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;600;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .food-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;margin-top:3rem}
+        .food-card{background:var(--card-dark);border-radius:15px;overflow:hidden;border:2px solid transparent;transition:all .3s}
+        .food-card:hover{border-color:var(--neon-orange);transform:scale(1.05)}
+        .food-image{height:180px;background:linear-gradient(135deg,var(--neon-orange),var(--cyber-yellow));display:flex;align-items:center;justify-content:center;font-size:5rem}
+        .food-content{padding:1.5rem}
+        .food-content h4{font-size:1.5rem;color:var(--neon-orange);margin-bottom:.5rem;font-weight:800}
+        .food-region{font-family:'Space Mono',monospace;font-size:.85rem;color:var(--electric-blue);text-transform:uppercase;margin-bottom:.5rem}
+    </style>
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+    <nav>
+        <a href="index.html" class="logo">KARNATAKA.EXE</a>
+        <div class="nav-container">
+            <div class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="timeline.html">Timeline</a></li>
+                <li><a href="regions.html">Regions</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="languages.html">Languages</a></li>
+                <li><a href="legends.html">Legends</a></li>
+                <li><a href="food.html" class="active">Food</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height:60vh">
+        <div class="hero-grid"></div>
+        <div class="hero-content">
+            <h1 class="glitch" data-text="FOOD GAME">FOOD GAME</h1>
+            <p class="hero-subtitle">Karnataka's Culinary Heritage</p>
+            <p class="hero-description">From coast to mountains - flavors that define us 🍛</p>
+        </div>
+    </section>
+
+    <section class="content-container">
+        <div class="food-grid">
+            <div class="food-card fade-up">
+                <div class="food-image">🍛</div>
+                <div class="food-content">
+                    <h4>Bisi Bele Bath</h4>
+                    <p class="food-region">South Karnataka</p>
+                    <p>The ULTIMATE comfort food. Rice + lentils + vegetables + tamarind + spices. Served with ghee, boondi, and chips. One bowl = happiness. This is Karnataka in a dish.</p>
+                </div>
+            </div>
+
+            <div class="food-card fade-up">
+                <div class="food-image">🫓</div>
+                <div class="food-content">
+                    <h4>Jolada Rotti + Ennegai</h4>
+                    <p class="food-region">North Karnataka</p>
+                    <p>Sorghum flatbread with stuffed brinjal curry. Rustic, earthy, and FILLING. Add some chutney powder and ghee. This is soul food. North Karnataka's pride.</p>
+                </div>
+            </div>
+
+            <div class="food-card fade-up">
+                <div class="food-image">🍞</div>
+                <div class="food-content">
+                    <h4>Mangalore Buns</h4>
+                    <p class="food-region">Coastal Karnataka</p>
+                    <p>Sweet banana puris. Fluffy, slightly sweet, perfect with coconut chutney. Breakfast champion. Coastal Karnataka's morning ritual. Light, delicious, addictive.</p>
+                </div>
+            </div>
+
+            <div class="food-card fade-up">
+                <div class="food-image">🥘</div>
+                <div class="food-content">
+                    <h4>Mysore Masala Dosa</h4>
+                    <p class="food-region">South Karnataka</p>
+                    <p>Crispy dosa with spicy red chutney and potato filling. The Mysore version hits different. Invented in Mysore (duh), now world-famous. Breakfast icon.</p>
+                </div>
+            </div>
+
+            <div class="food-card fade-up">
+                <div class="food-image">🍖</div>
+                <div class="food-content">
+                    <h4>Coorg Pandi Curry</h4>
+                    <p class="food-region">Kodagu (Malnad)</p>
+                    <p>Pork curry with Kodava spices. The kodampuli (black kokum) gives it that unique tang. Served with kadambuttu (rice balls). Non-veg heaven. Hills specialty.</p>
+                </div>
+            </div>
+
+            <div class="food-card fade-up">
+                <div class="food-image">🍲</div>
+                <div class="food-content">
+                    <h4>Neer Dosa</h4>
+                    <p class="food-region">Coastal Karnataka</p>
+                    <p>Paper-thin rice crepes. So light you can see through them. Served with chicken curry or chutney. Tulu Nadu breakfast favorite. Delicate but filling.</p>
+                </div>
+            </div>
+
+            <div class="food-card fade-up">
+                <div class="food-image">🥙</div>
+                <div class="food-content">
+                    <h4>Girmit</h4>
+                    <p class="food-region">North Karnataka</p>
+                    <p>Spicy puffed rice snack. Street food king. Puffed rice + onions + tomatoes + spices + lemon + sev. Chatpata perfection. Evening snack champion.</p>
+                </div>
+            </div>
+
+            <div class="food-card fade-up">
+                <div class="food-image">🍩</div>
+                <div class="food-content">
+                    <h4>Mysore Pak</h4>
+                    <p class="food-region">South Karnataka</p>
+                    <p>The GOAT of Indian sweets. Ghee + gram flour + sugar. Melt-in-mouth texture. Invented in Mysore Palace kitchens. Royal sweet, literally.</p>
+                </div>
+            </div>
+
+            <div class="food-card fade-up">
+                <div class="food-image">🐟</div>
+                <div class="food-content">
+                    <h4>Kane Rava Fry</h4>
+                    <p class="food-region">Coastal Karnataka</p>
+                    <p>Lady fish coated in semolina and spices, shallow fried. Crispy outside, tender inside. Coastal seafood at its best. Pairs with sol kadhi.</p>
+                </div>
+            </div>
+
+            <div class="food-card fade-up">
+                <div class="food-image">⚪</div>
+                <div class="food-content">
+                    <h4>Ragi Mudde</h4>
+                    <p class="food-region">All Karnataka</p>
+                    <p>Finger millet balls. Super nutritious. Served with sambar or bassaru. Strength food. Rural Karnataka's staple. Healthy carbs before health was trendy.</p>
+                </div>
+            </div>
+
+            <div class="food-card fade-up">
+                <div class="food-image">🥟</div>
+                <div class="food-content">
+                    <h4>Dharwad Peda</h4>
+                    <p class="food-region">North Karnataka</p>
+                    <p>Milk sweet from Dharwad. Rich, fudgy, and slightly caramelized. Each piece is handmade with love. Sweet legacy since 1850s. North Karnataka's gift to dessert lovers.</p>
+                </div>
+            </div>
+
+            <div class="food-card fade-up">
+                <div class="food-image">🍪</div>
+                <div class="food-content">
+                    <h4>Karadantu</h4>
+                    <p class="food-region">North Karnataka</p>
+                    <p>Sesame and jaggery sweet bars. Gokak specialty. Crunchy, sweet, and packed with energy. Traditional healthy snack. Winter favorite across Karnataka.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>That's Karnataka Unfiltered!</h2>
+        <p>You've explored 2000+ years of history, culture, and heritage</p>
+        <a href="index.html" class="btn btn-primary">Back to Home →</a>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h2 class="section-title" style="margin-bottom:1rem">KARNATAKA</h2>
+            <p style="font-size:1.2rem;margin-bottom:2rem">ನಮ್ಮ ಕರ್ನಾಟಕ, ನಮ್ಮ ಹೆಮ್ಮೆ // Our Karnataka, Our Pride</p>
+            <div class="footer-links">
+                <a href="timeline.html">Timeline</a><a href="regions.html">Regions</a><a href="culture.html">Culture</a>
+                <a href="languages.html">Languages</a><a href="legends.html">Legends</a><a href="food.html">Food</a>
+            </div>
+            <div class="footer-socials"><a href="#">📘</a><a href="#">📷</a><a href="#">🐦</a><a href="#">📺</a><a href="#">💬</a></div>
+            <p class="footer-text">Built with 💜 for Karnataka</p>
+            <p class="footer-text">This is OUR story. From 3rd century BCE to the digital age.</p>
+            <p class="footer-text">Keep the culture alive. Learn the language. Support local artisans. Visit the villages. Eat the food. Share the stories.</p>
+            <p class="footer-text" style="margin-top:2rem;opacity:.5;font-size:.8rem">© 2026 // Made for Gen-Z Karnataka enthusiasts // Share the heritage</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
